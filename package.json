@@ -1,6 +1,6 @@
 {
-  "name": "mobile",
-  "version": "0.0.1",
+  "name": "react-native",
+  "version": "0.0.1x",
   "private": true,
   "scripts": {
     "android": "react-native run-android",
@@ -29,5 +29,10 @@
     "jest": "^25.2.7",
     "metro-react-native-babel-preset": "^0.59.0",
     "react-test-renderer": "16.11.0"
-  }
+  },
+  "description": "New release GoStack corse",
+  "main": "index.js",
+  "repository": "https://github.com/Mrc-Junior/gostack-module-reactnative.git",
+  "author": "Mrc-Junior <mrjuniordx@gmail.com>",
+  "license": "MIT"
 }
